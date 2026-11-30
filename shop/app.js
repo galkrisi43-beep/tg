@@ -1073,7 +1073,8 @@
   }
 
   function loadJSON(url) {
-    return fetch(url, { cache: "no-cache" }).then(function (r) {
+    var sep = url.indexOf("?") >= 0 ? "&" : "?";
+    return fetch(url + sep + "v=" + Date.now(), { cache: "no-store" }).then(function (r) {
       if (!r.ok) throw new Error("http");
       return r.json();
     });
