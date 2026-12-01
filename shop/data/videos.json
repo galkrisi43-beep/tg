@@ -1,6 +1,154 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "groups": [
+    {
+      "id": "2026-12-01_B_regret_p3",
+      "headline": "😩 שאני מצטער שלא קניתי קודם · חלק 3",
+      "date": "2026-12-01",
+      "date_label": "1.12",
+      "cover": "img/covers/2026-12-01_B_regret_p3.jpg",
+      "products": [
+        {
+          "id": "1005008144737862",
+          "title": "פנס לד חזק נטען",
+          "desc": "זום, תצוגת סוללה, USB-C",
+          "cat": "gadgets",
+          "price": 13.39,
+          "orig": 28.8,
+          "discount": 54,
+          "orders": 21753,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_B_regret_p3_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c45c7SE1"
+        },
+        {
+          "id": "1005010706708624",
+          "title": "מנקה שמשה פנימית לרכב",
+          "desc": "ידית ארוכה, ראש מסתובב, מטלית מיקרופייבר",
+          "cat": "car",
+          "price": 9.69,
+          "orig": 19.38,
+          "discount": 50,
+          "orders": 18790,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_B_regret_p3_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3i4KV8h"
+        },
+        {
+          "id": "1005007097121432",
+          "title": "מטריה אוטומטית נגד רוח",
+          "desc": "שכבה כפולה, פתיחה/סגירה בלחיצה",
+          "cat": "home",
+          "price": 43.92,
+          "orig": 99.94,
+          "discount": 56,
+          "orders": 5591,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_B_regret_p3_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3znFU1r"
+        },
+        {
+          "id": "1005013512416500",
+          "title": "מעסה EMS לצוואר ולגב",
+          "desc": "8 מצבים, 19 עוצמות, שלט",
+          "cat": "home",
+          "price": 11.19,
+          "orig": 22.38,
+          "discount": 50,
+          "orders": 16220,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_B_regret_p3_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4EDwT5x"
+        },
+        {
+          "id": "1005009648991777",
+          "title": "מחזיק טלפון עמיד למים למקלחת",
+          "desc": "בלי קידוח, 360°, מסך מגע דרך הכיסוי",
+          "cat": "gadgets",
+          "price": 14.39,
+          "orig": 30.94,
+          "discount": 53,
+          "orders": 5269,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_B_regret_p3_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4PzM0zB"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01_A_mixed_p5",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 5",
+      "date": "2026-12-01",
+      "date_label": "1.12",
+      "cover": "img/covers/2026-12-01_A_mixed_p5.jpg",
+      "products": [
+        {
+          "id": "1005006997025901",
+          "title": "מחזיק טלפון גמיש למיטה",
+          "desc": "זרוע ארוכה 360°, קליפס למיטה/שולחן",
+          "cat": "gadgets",
+          "price": 14.09,
+          "orig": 28.9,
+          "discount": 51,
+          "orders": 19799,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_A_mixed_p5_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3fJzBId"
+        },
+        {
+          "id": "1005013266322248",
+          "title": "שעון לד דיגיטלי תלת-ממדי",
+          "desc": "קיר/שולחן, תאריך, טמפרטורה, מעורר",
+          "cat": "home",
+          "price": 32.39,
+          "orig": 69.66,
+          "discount": 54,
+          "orders": 11290,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_A_mixed_p5_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3nD8FK5"
+        },
+        {
+          "id": "1005013358097052",
+          "title": "מטאטא סיליקון קסם",
+          "desc": "מגב + מטאטא, לא מסתבך עם שערות",
+          "cat": "home",
+          "price": 17.49,
+          "orig": 36.24,
+          "discount": 52,
+          "orders": 19907,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_A_mixed_p5_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3cmxkVf"
+        },
+        {
+          "id": "1005008145042064",
+          "title": "מנורת לילה ציפור במגע",
+          "desc": "נטענת, 3 גווני אור, עמעום",
+          "cat": "home",
+          "price": 22.69,
+          "orig": 51.36,
+          "discount": 56,
+          "orders": 5099,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_A_mixed_p5_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3UzmDbP"
+        },
+        {
+          "id": "1005007170922707",
+          "title": "מברשת שיניים חשמלית סונית",
+          "desc": "נטענת USB, IPX7, כמה מצבים",
+          "cat": "gadgets",
+          "price": 12.75,
+          "orig": 29.16,
+          "discount": 56,
+          "orders": 9942,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-01_A_mixed_p5_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3KcNEmv"
+        }
+      ]
+    },
     {
       "id": "2026-11-30_B_regret_p2",
       "headline": "😩 שאני מצטער שלא קניתי קודם · חלק 2",
