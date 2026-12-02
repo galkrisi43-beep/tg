@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "groups": [
+    {
+      "id": "2026-12-02_B_homeyard_p1",
+      "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 1",
+      "date": "2026-12-02",
+      "date_label": "2.12",
+      "cover": "img/covers/2026-12-02_B_homeyard_p1.jpg",
+      "products": [
+        {
+          "id": "1005009648930864",
+          "title": "מצלמת אבטחה סולארית KERUI לחצר",
+          "desc": "עדשה כפולה, 6MP, WiFi/4G, סוללה + פאנל סולארי",
+          "cat": "home",
+          "price": 175.58,
+          "orig": 401.69,
+          "discount": 56,
+          "orders": 3954,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_B_homeyard_p1_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4rZOazf"
+        },
+        {
+          "id": "1005007009921225",
+          "title": "מנורה סולארית 148 לד עם חיישן תנועה",
+          "desc": "IP65, 3 מצבים",
+          "cat": "home",
+          "price": 24.93,
+          "orig": 57.05,
+          "discount": 56,
+          "orders": 7017,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_B_homeyard_p1_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3RjydqV"
+        },
+        {
+          "id": "1005010043936945",
+          "title": "מחבט יתושים חשמלי עם ראש מסתובב ומנורת UV",
+          "desc": "נטען, עומד לבד",
+          "cat": "home",
+          "price": 51.13,
+          "orig": 115.73,
+          "discount": 56,
+          "orders": 21435,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_B_homeyard_p1_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2zLeeDr"
+        },
+        {
+          "id": "1005012640087781",
+          "title": "פטריות לד סולאריות לגינה",
+          "desc": "נדלקות לבד בחושך, עמידות למים",
+          "cat": "home",
+          "price": 13.59,
+          "orig": 29.24,
+          "discount": 54,
+          "orders": 11062,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_B_homeyard_p1_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4kA9cFF"
+        },
+        {
+          "id": "1005010228829507",
+          "title": "מברשת ניקוי חשמלית מסתובבת 5 ב-1",
+          "desc": "נטענת, 5 ראשים",
+          "cat": "home",
+          "price": 31.99,
+          "orig": 70.49,
+          "discount": 55,
+          "orders": 4335,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_B_homeyard_p1_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4SUmRi5"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02_A_car_p1",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 1",
+      "date": "2026-12-02",
+      "date_label": "2.12",
+      "cover": "img/covers/2026-12-02_A_car_p1.jpg",
+      "products": [
+        {
+          "id": "1005009897116598",
+          "title": "מפוח טורבו אלחוטי לרכב",
+          "desc": "880,000RPM, סוללה 10000mAh, ייבוש + אבק",
+          "cat": "car",
+          "price": 143.88,
+          "orig": 354.64,
+          "discount": 59,
+          "orders": 4982,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_A_car_p1_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4p2Fic5"
+        },
+        {
+          "id": "1005007476806400",
+          "title": "מצלמת דרך 4K עם WiFi ו-GPS",
+          "desc": "ראיית לילה, אפליקציה, הקלטה 24 שעות",
+          "cat": "home",
+          "price": 138.32,
+          "orig": 316.46,
+          "discount": 56,
+          "orders": 6607,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_A_car_p1_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2JETLhF"
+        },
+        {
+          "id": "1005010089177415",
+          "title": "מטריית שמש לשמשה הקדמית",
+          "desc": "נפתחת כמו מטרייה, מתקפלת",
+          "cat": "home",
+          "price": 37.52,
+          "orig": 84.95,
+          "discount": 56,
+          "orders": 17258,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_A_car_p1_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4XB7f7P"
+        },
+        {
+          "id": "1005007987651877",
+          "title": "מתז קצף חשמלי לשטיפת רכב LEIBOO",
+          "desc": "2 ליטר, נטען",
+          "cat": "car",
+          "price": 57.88,
+          "orig": 131.0,
+          "discount": 56,
+          "orders": 6934,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_A_car_p1_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4erKjnf"
+        },
+        {
+          "id": "1005012993837869",
+          "title": "ארגונית לבד מתקפלת לתא המטען",
+          "desc": "תאים, נגד החלקה",
+          "cat": "gadgets",
+          "price": 18.69,
+          "orig": 38.74,
+          "discount": 52,
+          "orders": 19893,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-02_A_car_p1_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4MkwgIv"
+        }
+      ]
+    },
     {
       "id": "2026-12-01_B_regret_p3",
       "headline": "😩 שאני מצטער שלא קניתי קודם · חלק 3",
