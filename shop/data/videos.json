@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "groups": [
+    {
+      "id": "2026-12-03_B_regret_p4",
+      "headline": "😩 שאני מצטער שלא קניתי קודם · חלק 4",
+      "date": "2026-12-03",
+      "date_label": "3.12",
+      "cover": "img/covers/2026-12-03_B_regret_p4.jpg",
+      "products": [
+        {
+          "id": "1005008908884858",
+          "title": "כרית חימום חשמלית עם טיימר ושלט",
+          "desc": "למיטה/ספה, ניתנת לכביסה",
+          "cat": "home",
+          "price": 55.39,
+          "orig": 122.4,
+          "discount": 55,
+          "orders": 5357,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_B_regret_p4_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2xnjyfL"
+        },
+        {
+          "id": "1005013410873170",
+          "title": "מחממי ידיים נטענים – זוג",
+          "desc": "3 דרגות חום, נכנסים לכיס/כפפה",
+          "cat": "home",
+          "price": 42.39,
+          "orig": 93.7,
+          "discount": 55,
+          "orders": 2709,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_B_regret_p4_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c40syuKt"
+        },
+        {
+          "id": "1005007822405807",
+          "title": "רפידות חימום לנעליים USB",
+          "desc": "נחתכות למידה",
+          "cat": "gadgets",
+          "price": 17.09,
+          "orig": 37.78,
+          "discount": 55,
+          "orders": 2376,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_B_regret_p4_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3CEUxTR"
+        },
+        {
+          "id": "1005010037093148",
+          "title": "מעסה צוואר וכתפיים עם 'אצבעות'",
+          "desc": "נטען, 3 עוצמות, בלי חימום",
+          "cat": "home",
+          "price": 97.99,
+          "orig": 208.5,
+          "discount": 53,
+          "orders": 9095,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_B_regret_p4_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3NQevlF"
+        },
+        {
+          "id": "1005012681617603",
+          "title": "מנורת להבה מהבהבת USB",
+          "desc": "לד, מדמה נר",
+          "cat": "gadgets",
+          "price": 10.59,
+          "orig": 24.07,
+          "discount": 56,
+          "orders": 2666,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-03_B_regret_p4_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c33d5wsV"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03_A_mixed_p6",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 6",
+      "date": "2026-12-03",
+      "date_label": "3.12",
+      "cover": "img/covers/2026-12-03_A_mixed_p6.jpg",
+      "products": [
+        {
+          "id": "1005007791550948",
+          "title": "מקרן מיני חכם Magcubic HY300 Pro",
+          "desc": "אנדרואיד 14, WiFi6, מסתובב 180°",
+          "cat": "home",
+          "price": 173.39,
+          "orig": 383.16,
+          "discount": 55,
+          "orders": 9539,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_A_mixed_p6_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4D6UcYd"
+        },
+        {
+          "id": "1005010285534337",
+          "title": "ספל מערבב לבד 380 מ\"ל",
+          "desc": "נטען USB, תצוגה דיגיטלית, נירוסטה",
+          "cat": "gadgets",
+          "price": 39.39,
+          "orig": 79.98,
+          "discount": 51,
+          "orders": 3258,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_A_mixed_p6_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4P0eapn"
+        },
+        {
+          "id": "1005010572721500",
+          "title": "מנורת לילה פנס פיקסלים",
+          "desc": "נטענת Type-C, שלט, 16 צבעים",
+          "cat": "home",
+          "price": 69.9,
+          "orig": 139.8,
+          "discount": 50,
+          "orders": 11039,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_A_mixed_p6_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3hHceQv"
+        },
+        {
+          "id": "1005007540128142",
+          "title": "מצלמת ילדים שמדפיסה תמונות",
+          "desc": "מסך 2.8\", הדפסה תרמית, וידאו",
+          "cat": "kids",
+          "price": 78.39,
+          "orig": 173.18,
+          "discount": 55,
+          "orders": 4261,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_A_mixed_p6_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2wqxeWp"
+        },
+        {
+          "id": "1005012993985221",
+          "title": "פותחן ביצים / חותך קליפת ביצה",
+          "desc": "לחיצה אחת",
+          "cat": "kitchen",
+          "price": 8.59,
+          "orig": 17.18,
+          "discount": 50,
+          "orders": 5860,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-03_A_mixed_p6_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c44V5bMZ"
+        }
+      ]
+    },
     {
       "id": "2026-12-02_B_homeyard_p1",
       "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 1",
