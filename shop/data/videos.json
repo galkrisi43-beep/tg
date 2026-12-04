@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "groups": [
+    {
+      "id": "2026-12-04_B_mixed_p7",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 7",
+      "date": "2026-12-04",
+      "date_label": "4.12",
+      "cover": "img/covers/2026-12-04_B_mixed_p7.jpg",
+      "products": [
+        {
+          "id": "1005007805656389",
+          "title": "תג איתור חכם לאפל Find My",
+          "desc": "בלוטוס, התראת שכחה, רמקול",
+          "cat": "gadgets",
+          "price": 34.79,
+          "orig": 72.48,
+          "discount": 52,
+          "orders": 11021,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_B_mixed_p7_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2QVuz7b"
+        },
+        {
+          "id": "1005010606760672",
+          "title": "סוללה ניידת Vention 10000mAh מיני עם כבל USB-C מובנה",
+          "desc": "22.5W",
+          "cat": "gadgets",
+          "price": 105.9,
+          "orig": 196.11,
+          "discount": 46,
+          "orders": 16579,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_B_mixed_p7_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3F0ZyPX"
+        },
+        {
+          "id": "1005008660310361",
+          "title": "סט מטחנות מלח ופלפל חשמליות נטענות עם תאורת לד ובסיס",
+          "desc": "",
+          "cat": "home",
+          "price": 32.99,
+          "orig": 68.73,
+          "discount": 52,
+          "orders": 3554,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_B_mixed_p7_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c38owuxr"
+        },
+        {
+          "id": "1005010089176367",
+          "title": "מדפסת מדבקות תרמית Marklife P15",
+          "desc": "בלוטוס, אפליקציה, בלי דיו",
+          "cat": "gadgets",
+          "price": 55.79,
+          "orig": 111.57,
+          "discount": 50,
+          "orders": 5139,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_B_mixed_p7_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c31qFwCh"
+        },
+        {
+          "id": "1005010089239157",
+          "title": "משאבת ואקום חשמלית נטענת לאוכל",
+          "desc": "לשקיות/קופסאות ואקום",
+          "cat": "home",
+          "price": 22.9,
+          "orig": 47.71,
+          "discount": 52,
+          "orders": 6619,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_B_mixed_p7_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3qLKx4l"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04_A_car_p2",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 2",
+      "date": "2026-12-04",
+      "date_label": "4.12",
+      "cover": "img/covers/2026-12-04_A_car_p2.jpg",
+      "products": [
+        {
+          "id": "1005011717877405",
+          "title": "מתאם CarPlay / Android Auto אלחוטי",
+          "desc": "מיני דונגל USB, Plug & Play",
+          "cat": "gadgets",
+          "price": 36.59,
+          "orig": 76.23,
+          "discount": 52,
+          "orders": 7805,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_A_car_p2_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3S8XzwD"
+        },
+        {
+          "id": "1005007009858804",
+          "title": "מסך HUD חכם OBD2 + GPS לדשבורד",
+          "desc": "מהירות, סל\"ד, טורבו, התראות",
+          "cat": "home",
+          "price": 106.69,
+          "orig": 213.3,
+          "discount": 50,
+          "orders": 3407,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_A_car_p2_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4L2KJRb"
+        },
+        {
+          "id": "1005007987686599",
+          "title": "כרית חימום 12V למושב הרכב Yannice",
+          "desc": "למצית, דרגות חום",
+          "cat": "car",
+          "price": 70.39,
+          "orig": 140.78,
+          "discount": 50,
+          "orders": 1893,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_A_car_p2_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c39XsyA9"
+        },
+        {
+          "id": "1005013255353490",
+          "title": "משדר FM בלוטוס + מטען מהיר 22.5W עם תאורת RGB",
+          "desc": "דיבורית, MP3",
+          "cat": "gadgets",
+          "price": 23.39,
+          "orig": 46.79,
+          "discount": 50,
+          "orders": 7391,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_A_car_p2_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3uSDxT3"
+        },
+        {
+          "id": "1005008406031721",
+          "title": "מפיץ ריח / מכשיר אדים חכם לרכב",
+          "desc": "5 מצבים, תאורה, למחזיק כוסות",
+          "cat": "car",
+          "price": 12.79,
+          "orig": 25.59,
+          "discount": 50,
+          "orders": 2197,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-04_A_car_p2_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3rhIRBT"
+        }
+      ]
+    },
     {
       "id": "2026-12-03_B_regret_p4",
       "headline": "😩 שאני מצטער שלא קניתי קודם · חלק 4",
