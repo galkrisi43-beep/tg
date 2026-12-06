@@ -37,165 +37,25 @@
   function isAffiliate(url) {
     return typeof url === "string" && url.indexOf("s.click.aliexpress.com") !== -1;
   }
-  const resolveCache = {};
-  const resolvePending = {};
-  function isAndroid() { return /Android/i.test(navigator.userAgent || ""); }
-  function isIOS() { return /iPhone|iPad|iPod/i.test(navigator.userAgent || ""); }
-  function inAppName() {
-    const ua = navigator.userAgent || "";
-    if (/BytedanceWebview|TikTok|musical_ly/i.test(ua)) return "tiktok";
-    if (/Barcelona/i.test(ua)) return "threads";
-    if (/Instagram/i.test(ua)) return "instagram";
-    if (/FBAN|FBAV|FB_IAB/i.test(ua)) return "facebook";
-    return "";
+  function isMobile() {
+    return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
   }
-  function isInAppBrowser() {
-    const ua = navigator.userAgent || "";
-    return !!inAppName()
-      || /Line\/|Snapchat|Twitter|Pinterest|MicroMessenger/i.test(ua)
-      || (/Android/i.test(ua) && /; wv\)/.test(ua));
-  }
-  function isTrapInApp() {
-    return /tiktok|instagram|facebook|threads/.test(inAppName());
-  }
-  function intentUrl(url, packageName) {
-    const raw = String(url || "");
-    const path = raw.replace(/^https?:\/\//i, "");
-    return "intent://" + path + "#Intent;scheme=https;package=" + packageName +
-      ";S.browser_fallback_url=" + encodeURIComponent(raw) + ";end";
-  }
-  function aliIntent(url) { return intentUrl(url, "com.alibaba.aliexpresshd"); }
-  function hasAffParams(url) {
-    return /aff_|aff_fcid|aff_short_key|aff_platform|aff_trace_key|albch=|dp=|sk=/.test(String(url || ""));
-  }
-  function isLaunchHref(h) {
-    h = String(h || "");
-    return /^intent:/i.test(h)
-      || /^https:\/\/([a-z0-9-]+\.)*aliexpress\.(com|us|ru)\//i.test(h);
-  }
-  function launchHref(dest) {
-    dest = String(dest || "");
-    if (!dest) return dest;
-    if (isAndroid()) return aliIntent(dest);
-    return dest;
-  }
-  function setBuyHref(a, dest) {
-    if (!a || !dest) return;
-    const href = launchHref(dest);
-    a.setAttribute("href", href);
-    a.setAttribute("rel", "noopener");
-    if (!isAndroid() && !isIOS()) a.setAttribute("target", "_blank");
-    else a.removeAttribute("target");
-  }
-  function prefetchResolve(url, cb) {
-    if (!url || !isAffiliate(url)) { if (cb) cb(null); return; }
-    if (resolveCache[url]) { if (cb) cb(resolveCache[url]); return; }
-    if (resolvePending[url]) { if (cb) resolvePending[url].push(cb); return; }
-    resolvePending[url] = cb ? [cb] : [];
-    const opts = { headers: trackHeaders(), credentials: "include" };
-    fetch(API_BASE + "/resolve?url=" + encodeURIComponent(url), opts)
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        const dest = (d && d.ok && d.aff && d.final) ? d.final : null;
-        if (dest) resolveCache[url] = dest;
-        const waits = resolvePending[url] || [];
-        delete resolvePending[url];
-        waits.forEach(function (fn) { try { fn(dest); } catch (e) {} });
-      })
-      .catch(function () {
-        const waits = resolvePending[url] || [];
-        delete resolvePending[url];
-        waits.forEach(function (fn) { try { fn(null); } catch (e) {} });
+  function bindBuyLinks(el) {
+    if (!el) return;
+    el.querySelectorAll("a.buy[data-link]").forEach(function (btn) {
+      if (btn._piniBuyBound) return;
+      btn._piniBuyBound = true;
+      btn.addEventListener("click", function () {
+        track({
+          kind: "buy",
+          product_id: btn.getAttribute("data-id"),
+          title: btn.getAttribute("data-title"),
+          price: btn.getAttribute("data-price"),
+          section: btn.getAttribute("data-section") || "search",
+        });
       });
-  }
-  function showOpenAppPrompt(dest) {
-
-    let bar = document.getElementById("open-hint");
-    if (!bar) {
-      bar = document.createElement("div");
-      bar.id = "open-hint";
-      bar.className = "open-hint";
-      document.body.appendChild(bar);
-    }
-    bar.hidden = false;
-    bar.innerHTML =
-      "<p>הקישור מוכן. לחצו כדי לפתוח את אפליקציית אלי אקספרס.</p>" +
-      '<div class="open-hint-row">' +
-      '<a class="open-hint-btn" id="open-app-cta" rel="noopener">פתחו באפליקציה</a>' +
-      '<button type="button" class="open-hint-btn ghost" data-act="close">סגור</button>' +
-      "</div>";
-    const a = document.getElementById("open-app-cta");
-    if (a) setBuyHref(a, dest);
-    if (!bar._bound) {
-      bar._bound = true;
-      bar.addEventListener("click", function (e) {
-        if (e.target && e.target.getAttribute && e.target.getAttribute("data-act") === "close") {
-          bar.hidden = true;
-        }
-      });
-    }
-  }
-  function launchAli(dest, fallback) {
-    const start = dest || fallback;
-    if (!start) return;
-    if (isAndroid()) {
-      window.location.href = aliIntent(start);
-      return;
-    }
-    window.location.href = start;
-  }
-  function openBuy(url, ev) {
-    if (!isAffiliate(url)) {
-      if (ev) ev.preventDefault();
-      return;
-    }
-    const btn = ev && ev.currentTarget;
-    track({
-      kind: "buy",
-      product_id: btn && btn.getAttribute("data-id"),
-      title: btn && btn.getAttribute("data-title"),
-      price: btn && btn.getAttribute("data-price"),
-      section: (btn && btn.getAttribute("data-section")) || "search",
-    });
-    const tg = window.Telegram && window.Telegram.WebApp;
-    const inTg = !!(tg && typeof tg.openLink === "function" && (tg.initData || (tg.initDataUnsafe && tg.initDataUnsafe.user) || (tg.platform && tg.platform !== "unknown")));
-    if (inTg) {
-      if (ev) ev.preventDefault();
-      const go = function (dest) { try { tg.openLink(dest, { try_instant_view: false }); } catch (e) { launchAli(dest, url); } };
-      if (resolveCache[url]) return go(resolveCache[url]);
-      prefetchResolve(url, function (dest) { go(dest || url); });
-      return;
-    }
-    const dest = resolveCache[url];
-    if (dest && btn) setBuyHref(btn, dest);
-    const href = (btn && btn.getAttribute("href")) || "";
-    if (dest && isLaunchHref(href)) {
-      return;
-    }
-    if (ev) ev.preventDefault();
-    if (dest) {
-      launchAli(dest, url);
-      return;
-    }
-    showOpenAppPrompt(url);
-    const cta = document.getElementById("open-app-cta");
-    if (cta) cta.textContent = "מכין את הקישור…";
-    prefetchResolve(url, function (d) {
-      const ready = d || url;
-      if (cta) {
-        setBuyHref(cta, ready);
-        cta.textContent = "פתחו באפליקציה";
-      }
     });
   }
-  window.__piniLinks = {
-    intentUrl: intentUrl,
-    aliIntent: aliIntent,
-    launchHref: launchHref,
-    hasAffParams: hasAffParams,
-    isTrapInApp: isTrapInApp,
-    inAppName: inAppName,
-  };
   const API_BASE = "https://84-13-70-240.sslip.io";
   function isShopTest() {
     try {
@@ -340,7 +200,7 @@
             '" data-title="' + esc(p.title || "") +
             '" data-price="' + esc(p.price == null ? "" : p.price) +
             '" data-section="' + esc(cardSection(opts)) +
-            '" rel="noopener">לרכישה</a>' +
+            '" rel="noopener"' + (isMobile() ? "" : ' target="_blank"') + ">לרכישה</a>" +
           (opts && opts.similar && p.id ? '<button type="button" class="more" data-similar="' + esc(p.id) + '">עוד כאלה</button>' : "") +
         "</div>" +
       "</article>"
@@ -381,13 +241,7 @@
   }
 
   function bind(el) {
-    el.querySelectorAll("[data-link]").forEach(function (btn) {
-      const url = btn.getAttribute("data-link");
-      setBuyHref(btn, resolveCache[url] || url);
-      prefetchResolve(url, function (dest) { if (dest) setBuyHref(btn, dest); });
-      btn.addEventListener("pointerdown", function () { prefetchResolve(url); }, { passive: true });
-      btn.addEventListener("click", function (e) { openBuy(url, e); });
-    });
+    bindBuyLinks(el);
     el.querySelectorAll("[data-go]").forEach(function (a) {
       a.addEventListener("click", function (e) {
         const go = a.getAttribute("data-go");
@@ -414,13 +268,7 @@
 
   function bindResults(el) {
     if (!el) return;
-    el.querySelectorAll("[data-link]").forEach(function (btn) {
-      const url = btn.getAttribute("data-link");
-      setBuyHref(btn, resolveCache[url] || url);
-      prefetchResolve(url, function (dest) { if (dest) setBuyHref(btn, dest); });
-      btn.addEventListener("pointerdown", function () { prefetchResolve(url); }, { passive: true });
-      btn.addEventListener("click", function (e) { openBuy(url, e); });
-    });
+    bindBuyLinks(el);
     el.querySelectorAll("[data-go]").forEach(function (a) {
       a.addEventListener("click", function (e) {
         const go = a.getAttribute("data-go");
