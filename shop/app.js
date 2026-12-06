@@ -40,12 +40,94 @@
   function isMobile() {
     return /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
   }
+  function viewKey() {
+    return (location.pathname || "") + (location.search || "");
+  }
+  function saveView() {
+    try {
+      const y = window.scrollY || window.pageYOffset || 0;
+      const prev = savedView();
+      const useY = (prev && typeof prev.y === "number" && prev.y > y) ? prev.y : y;
+      sessionStorage.setItem("pini_view", JSON.stringify({
+        key: viewKey(),
+        page: state.page,
+        y: useY,
+        t: Date.now(),
+      }));
+    } catch (e) {}
+  }
+  function savedView() {
+    try {
+      const v = JSON.parse(sessionStorage.getItem("pini_view") || "null");
+      if (!v || v.key !== viewKey()) return null;
+      if (Date.now() - (v.t || 0) > 60 * 60 * 1000) return null;
+      return v;
+    } catch (e) { return null; }
+  }
+  function restoreView() {
+    const v = savedView();
+    if (!v) return;
+    const y = Number(v.y) || 0;
+    window.scrollTo(0, y);
+    requestAnimationFrame(function () { window.scrollTo(0, y); });
+  }
+  function expectedBuyCount() {
+    if (state.aliStatus === "loading") return -1;
+    let list = [];
+    if (state.page === "videos") {
+      const q = (state.query || "").trim();
+      (state.videos || []).forEach(function (g) {
+        (g.products || []).forEach(function (p) {
+          if (isAffiliate(p.link) && matchesQuery(p, q) && underPrice(p)) list.push(p);
+        });
+      });
+    } else if (state.page === "cat") {
+      list = uniqueById(allProducts().filter(function (p) {
+        return p.cat === state.cat && isAffiliate(p.link) && underPrice(p);
+      }));
+    } else {
+      const q = (state.query || "").trim();
+      const searching = q.length >= 2 || state.aliKind === "photo" || state.aliKind === "similar";
+      if (searching) {
+        list = (state.aliProducts || []).filter(function (p) {
+          return isAffiliate(p.link) && underPrice(p);
+        });
+      } else {
+        list = (state.hot || []).filter(function (p) { return isAffiliate(p.link) && underPrice(p); });
+      }
+    }
+    return list.length;
+  }
+  function ensureRendered() {
+    if (state.aliStatus === "loading") return;
+    const expect = expectedBuyCount();
+    const have = document.querySelectorAll("a.buy").length;
+    if (expect < 0) return;
+    if (expect > 0 && have === expect) {
+      restoreView();
+      return;
+    }
+    if (expect > have) {
+      draw({ keepScroll: true, silent: true });
+      if (document.querySelectorAll("a.buy").length === expect) {
+        restoreView();
+        return;
+      }
+    }
+    try {
+      const flag = "pini_repair";
+      if (sessionStorage.getItem(flag) === viewKey()) return;
+      sessionStorage.setItem(flag, viewKey());
+    } catch (e) {}
+    location.reload();
+  }
   function bindBuyLinks(el) {
     if (!el) return;
     el.querySelectorAll("a.buy[data-link]").forEach(function (btn) {
       if (btn._piniBuyBound) return;
       btn._piniBuyBound = true;
       btn.addEventListener("click", function () {
+        saveView();
         track({
           kind: "buy",
           product_id: btn.getAttribute("data-id"),
@@ -856,7 +938,9 @@
     bindResults(box);
   }
 
-  function draw() {
+  function draw(opts) {
+    opts = opts || {};
+    const keepY = opts.keepScroll ? (window.scrollY || window.pageYOffset || 0) : 0;
     if (state.failed && !state.videos.length && !state.hot.length) {
       root.innerHTML = header(true) +
         '<div class="err">משהו השתבש בטעינת המוצרים. רעננו את העמוד, או חפשו למעלה בכל אלי.</div>';
@@ -868,9 +952,16 @@
     else html = viewHome();
     root.innerHTML = html;
     bind(root);
-    window.scrollTo(0, 0);
+    if (opts.keepScroll) {
+      window.scrollTo(0, keepY);
+      requestAnimationFrame(function () { window.scrollTo(0, keepY); });
+    } else if (!opts.skipScroll) {
+      window.scrollTo(0, 0);
+    }
     if (state.page === "home" && !(state.query || "").trim()) startPlaceholder();
-    track({ kind: "page", page: state.page === "videos" ? "videos" : (state.page === "cat" ? "cat" : "home") });
+    if (!opts.silent) {
+      track({ kind: "page", page: state.page === "videos" ? "videos" : (state.page === "cat" ? "cat" : "home") });
+    }
   }
 
   function urlFor(page, opts) {
@@ -929,6 +1020,9 @@
   }
 
   parseEntry();
+  try {
+    history.replaceState({ page: state.page, cat: state.cat, query: state.query }, "", location.pathname + location.search + location.hash);
+  } catch (e) {}
   initTg();
   Promise.all([
     loadJSON("data/videos.json").catch(function () { state.failed = true; return { groups: [] }; }),
@@ -937,20 +1031,52 @@
     state.videos = (pair[0] && pair[0].groups) || [];
     state.hot = (pair[1] && pair[1].products) || [];
     if (!state.videos.length && !state.hot.length) state.failed = true;
-    draw();
+    const back = savedView();
+    draw({ keepScroll: !!back, skipScroll: !!back, silent: !!back });
+    if (back) restoreView();
+    try { sessionStorage.removeItem("pini_repair"); } catch (e) {}
     if (state.page === "home" && (state.query || "").trim().length >= 2) {
       startAliSearch(state.query);
     }
   });
+  window.addEventListener("pagehide", function () { saveView(); });
+  window.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") saveView();
+  });
+  window.addEventListener("pageshow", function (e) {
+    if (!e.persisted) {
+      restoreView();
+      return;
+    }
+    // Returning via back-forward cache can leave the product list and
+    // even in-memory data truncated. Reload from source and restore scroll.
+    try {
+      const flag = "pini_repair";
+      if (sessionStorage.getItem(flag) === viewKey()) {
+        restoreView();
+        return;
+      }
+      sessionStorage.setItem(flag, viewKey());
+    } catch (err) {}
+    location.reload();
+  });
   window.addEventListener("popstate", function (e) {
+    const prev = state.page;
     if (e.state && e.state.page) {
       state.page = e.state.page;
       state.cat = e.state.cat || null;
       state.query = e.state.query || "";
-      draw();
     } else {
       parseEntry();
-      draw();
+    }
+    const same = state.page === prev;
+    const expect = expectedBuyCount();
+    const have = document.querySelectorAll("a.buy").length;
+    if (same && expect >= 0 && have === expect && expect > 0) {
+      restoreView();
+    } else {
+      draw({ keepScroll: same });
+      if (same) restoreView();
     }
     if (state.page === "home" && (state.query || "").trim().length >= 2) {
       startAliSearch(state.query);
