@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "groups": [
+    {
+      "id": "2026-12-06_B_mixed_p8",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 8",
+      "date": "2026-12-06",
+      "date_label": "6.12",
+      "cover": "img/covers/2026-12-06_B_mixed_p8.jpg",
+      "products": [
+        {
+          "id": "1005010635625080",
+          "title": "שעון מעורר זריחה מלאכותית + 30 צלילי רעש לבן + מנורת לילה RGB",
+          "desc": "",
+          "cat": "home",
+          "price": 94.69,
+          "orig": 197.27,
+          "discount": 52,
+          "orders": 3456,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-06_B_mixed_p8_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3fhK0Nj"
+        },
+        {
+          "id": "1005012479614679",
+          "title": "טבעת חכמה 2026 – דופק, חמצן בדם, שינה, עמידות 5ATM",
+          "desc": "",
+          "cat": "home",
+          "price": 50.99,
+          "orig": 101.98,
+          "discount": 50,
+          "orders": 4151,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_B_mixed_p8_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3cCsVlP"
+        },
+        {
+          "id": "1005010439199972",
+          "title": "מנורת לילה קריסטל עם הקרנת גלי מים מסתובבת, 16 צבעי RGB",
+          "desc": "",
+          "cat": "home",
+          "price": 22.49,
+          "orig": 45.02,
+          "discount": 50,
+          "orders": 8570,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_B_mixed_p8_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3UIZ1Zn"
+        },
+        {
+          "id": "1005010653137995",
+          "title": "מעסה קרקפת חשמלי נטען עם אור אדום וראשי סיליקון, מהירות מתכווננת",
+          "desc": "",
+          "cat": "home",
+          "price": 36.19,
+          "orig": 72.29,
+          "discount": 50,
+          "orders": 3862,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_B_mixed_p8_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3nbDUad"
+        },
+        {
+          "id": "1005006860628999",
+          "title": "מכונת ניקוי אולטראסונית נטענת USB למשקפיים, תכשיטים ושעונים",
+          "desc": "",
+          "cat": "gadgets",
+          "price": 26.49,
+          "orig": 52.96,
+          "discount": 50,
+          "orders": 8828,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_B_mixed_p8_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3txuSGZ"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06_A_car_p3",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 3",
+      "date": "2026-12-06",
+      "date_label": "6.12",
+      "cover": "img/covers/2026-12-06_A_car_p3.jpg",
+      "products": [
+        {
+          "id": "1005010285533277",
+          "title": "פנס הקרנה אלחוטי לדלת הרכב – כנפיים מוארות",
+          "desc": "זוג, על סוללה, בלי חיווט",
+          "cat": "car",
+          "price": 11.69,
+          "orig": 24.35,
+          "discount": 52,
+          "orders": 3261,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_A_car_p3_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4r9jwrB"
+        },
+        {
+          "id": "1005009457140096",
+          "title": "בוסטר התנעה 5000A + קומפרסור 150PSI PAIVIROKU 4-in-1",
+          "desc": "פנס, פאוורבנק",
+          "cat": "home",
+          "price": 203.99,
+          "orig": 599.97,
+          "discount": 66,
+          "orders": 2671,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-06_A_car_p3_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4SYUvF7"
+        },
+        {
+          "id": "1005008077700272",
+          "title": "ערכת ליטוש וחידוש פנסי רכב",
+          "desc": "משחה להסרת הצהבה ושריטות",
+          "cat": "car",
+          "price": 9.29,
+          "orig": 19.35,
+          "discount": 52,
+          "orders": 8686,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_A_car_p3_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c354xxDJ"
+        },
+        {
+          "id": "1005007636163626",
+          "title": "מערכת TPMS סולארית HTMCK – 4 חיישנים + מסך לדשבורד",
+          "desc": "לחץ וטמפרטורה",
+          "cat": "home",
+          "price": 46.59,
+          "orig": 97.06,
+          "discount": 52,
+          "orders": 2447,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_A_car_p3_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3EKky53"
+        },
+        {
+          "id": "1005010706919284",
+          "title": "כרית צוואר 3D למשענת ראש ברכב",
+          "desc": "אוניברסלית, רכה",
+          "cat": "car",
+          "price": 34.59,
+          "orig": 69.23,
+          "discount": 50,
+          "orders": 7208,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-06_A_car_p3_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2zPLz09"
+        }
+      ]
+    },
     {
       "id": "2026-12-04_B_mixed_p7",
       "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 7",
