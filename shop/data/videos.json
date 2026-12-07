@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "groups": [
+    {
+      "id": "2026-12-07_B_homeyard_p2",
+      "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 2",
+      "date": "2026-12-07",
+      "date_label": "7.12",
+      "cover": "img/covers/2026-12-07_B_homeyard_p2.jpg",
+      "products": [
+        {
+          "id": "1005007476666646",
+          "title": "מצלמת אבטחה ביתית Boykeep 2K, מסתובבת 360°, WiFi 5G/2.4G, ראיית לילה ודיבור דו-כיווני",
+          "desc": "",
+          "cat": "home",
+          "price": 84.9,
+          "orig": 179.66,
+          "discount": 53,
+          "orders": 5207,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_B_homeyard_p2_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3O339sD"
+        },
+        {
+          "id": "1005007805660107",
+          "title": "פלס לייזר Pracmanu מיני 12 קווים 3D, פילוס עצמי 360°",
+          "desc": "לייזר ירוק",
+          "cat": "home",
+          "price": 115.99,
+          "orig": 256.34,
+          "discount": 55,
+          "orders": 3702,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_B_homeyard_p2_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3CNhfAz"
+        },
+        {
+          "id": "1005007168676410",
+          "title": "שרשרת אורות סולארית כדורי קריסטל לחצר ולמרפסת",
+          "desc": "עמידה למים, אור לבן חם",
+          "cat": "home",
+          "price": 20.79,
+          "orig": 44.0,
+          "discount": 53,
+          "orders": 6911,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_B_homeyard_p2_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c33sSATT"
+        },
+        {
+          "id": "1005011653963252",
+          "title": "מברגה/מקדחה חשמלית מיני נטענת עם מומנט מתכוונן וסט ביטים",
+          "desc": "",
+          "cat": "tools",
+          "price": 57.99,
+          "orig": 126.06,
+          "discount": 54,
+          "orders": 1595,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_B_homeyard_p2_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3Zmc8k9"
+        },
+        {
+          "id": "1005008248066647",
+          "title": "פנס עבודה COB נטען USB, מתקפל 360°, מגנט ווו תלייה",
+          "desc": "",
+          "cat": "gadgets",
+          "price": 10.49,
+          "orig": 22.8,
+          "discount": 54,
+          "orders": 15544,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_B_homeyard_p2_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2xTagwt"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07_A_mixed_p9",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 9",
+      "date": "2026-12-07",
+      "date_label": "7.12",
+      "cover": "img/covers/2026-12-07_A_mixed_p9.jpg",
+      "products": [
+        {
+          "id": "1005007822676011",
+          "title": "קונסולת משחקי רטרו כף יד R36S",
+          "desc": "מסך 3.5\" IPS, מערכת ArkOS, 64/128GB",
+          "cat": "home",
+          "price": 116.39,
+          "orig": 257.16,
+          "discount": 55,
+          "orders": 7306,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_A_mixed_p9_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4Si9FV7"
+        },
+        {
+          "id": "1005006863756758",
+          "title": "שעון מעורר דיגיטלי עם הקרנה על התקרה",
+          "desc": "זרוע 180°, טמפרטורה, נודניק, USB",
+          "cat": "gadgets",
+          "price": 34.19,
+          "orig": 68.38,
+          "discount": 50,
+          "orders": 4986,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_A_mixed_p9_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4rJykhB"
+        },
+        {
+          "id": "1005009234715670",
+          "title": "שעון חכם 2026 – מסך 2.01\", שיחות בלוטוס, מעקב כושר",
+          "desc": "אנדרואיד/iOS",
+          "cat": "gadgets",
+          "price": 25.69,
+          "orig": 52.98,
+          "discount": 52,
+          "orders": 3411,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_A_mixed_p9_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2zZUnw9"
+        },
+        {
+          "id": "1005010089200332",
+          "title": "רמקול בלוטוס מיני INEYES G200 עם תאורת RGB ומגנט",
+          "desc": "BT5.3",
+          "cat": "gadgets",
+          "price": 20.79,
+          "orig": 41.58,
+          "discount": 50,
+          "orders": 1533,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_A_mixed_p9_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4kzlly1"
+        },
+        {
+          "id": "1005007856997942",
+          "title": "פותחן יין חשמלי נטען",
+          "desc": "כפתור אחד, טעינת USB-C",
+          "cat": "gadgets",
+          "price": 32.39,
+          "orig": 66.78,
+          "discount": 51,
+          "orders": 1332,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-07_A_mixed_p9_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3EU5mf3"
+        }
+      ]
+    },
     {
       "id": "2026-12-06_B_mixed_p8",
       "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 8",
