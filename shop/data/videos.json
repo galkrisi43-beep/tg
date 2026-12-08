@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "groups": [
+    {
+      "id": "2026-12-08_B_mixed_p10",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 10",
+      "date": "2026-12-08",
+      "date_label": "8.12",
+      "cover": "img/covers/2026-12-08_B_mixed_p10.jpg",
+      "products": [
+        {
+          "id": "1005012594430190",
+          "title": "אוזניות אלחוטיות HTC NE79",
+          "desc": "BT 6.0, תרגום AI ל-135 שפות, ENC",
+          "cat": "gadgets",
+          "price": 24.9,
+          "orig": 55.62,
+          "discount": 55,
+          "orders": 33194,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_B_mixed_p10_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4prigFb"
+        },
+        {
+          "id": "1005006678181206",
+          "title": "סרט ראש / מסכת שינה עם אוזניות בלוטוס מובנות",
+          "desc": "HOMEFISH",
+          "cat": "gadgets",
+          "price": 15.99,
+          "orig": 33.66,
+          "discount": 52,
+          "orders": 4283,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_B_mixed_p10_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2JoktJJ"
+        },
+        {
+          "id": "1005010332359535",
+          "title": "כרית חימום פרוותית לרגליים בחיבור USB",
+          "desc": "נשטפת",
+          "cat": "gadgets",
+          "price": 20.69,
+          "orig": 45.98,
+          "discount": 55,
+          "orders": 3148,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_B_mixed_p10_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4Xl49il"
+        },
+        {
+          "id": "1005010155286595",
+          "title": "לוח ציור/כתיבה LCD צבעוני לילדים",
+          "desc": "8.5–16 אינץ', מחיקה בלחיצה",
+          "cat": "kids",
+          "price": 18.09,
+          "orig": 39.11,
+          "discount": 54,
+          "orders": 8866,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_B_mixed_p10_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4M2TAzX"
+        },
+        {
+          "id": "1005007477054085",
+          "title": "מכשיר סילון מים נטען לניקוי השיניים",
+          "desc": "3 מצבים, IPX7",
+          "cat": "home",
+          "price": 31.59,
+          "orig": 70.2,
+          "discount": 55,
+          "orders": 3450,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_B_mixed_p10_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4eNbhqN"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08_A_car_p4",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 4",
+      "date": "2026-12-08",
+      "date_label": "8.12",
+      "cover": "img/covers/2026-12-08_A_car_p4.jpg",
+      "products": [
+        {
+          "id": "1005010043955838",
+          "title": "מכונת פוליש/ווקס אלחוטית נטענת לרכב",
+          "desc": "הסרת שריטות, ליטוש, ניקוי שמשות",
+          "cat": "car",
+          "price": 146.99,
+          "orig": 293.98,
+          "discount": 50,
+          "orders": 7971,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_A_car_p4_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4kUYUOt"
+        },
+        {
+          "id": "1005012698650176",
+          "title": "מגירת/מגש אחסון אוניברסלי מתחת למושב הקדמי",
+          "desc": "ABS, נגד החלקה",
+          "cat": "car",
+          "price": 19.29,
+          "orig": 44.65,
+          "discount": 57,
+          "orders": 19997,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_A_car_p4_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3RZJVZj"
+        },
+        {
+          "id": "1005013002560358",
+          "title": "כיסוי הגה אוניברסלי זוגי",
+          "desc": "קרבון/עור, נגד החלקה, חם לחורף",
+          "cat": "home",
+          "price": 23.59,
+          "orig": 52.42,
+          "discount": 55,
+          "orders": 3869,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_A_car_p4_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4SKESBT"
+        },
+        {
+          "id": "1005010572784362",
+          "title": "מטען אלחוטי מגנטי לרכב 30W עם תאורת LED ומחזיק לפתח האוורור",
+          "desc": "",
+          "cat": "car",
+          "price": 29.39,
+          "orig": 58.82,
+          "discount": 50,
+          "orders": 7843,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_A_car_p4_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4rPtT2z"
+        },
+        {
+          "id": "1005011743834292",
+          "title": "ארגונית לגב המושב עם מחזיק טאבלט (מסך מגע) וכיסים, עמידה למים",
+          "desc": "",
+          "cat": "car",
+          "price": 11.49,
+          "orig": 23.02,
+          "discount": 50,
+          "orders": 3654,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-08_A_car_p4_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2zoRWMV"
+        }
+      ]
+    },
     {
       "id": "2026-12-07_B_homeyard_p2",
       "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 2",
