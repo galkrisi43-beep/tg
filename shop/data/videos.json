@@ -1,6 +1,154 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "groups": [
+    {
+      "id": "2026-12-09_B_homeyard_p3",
+      "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 3",
+      "date": "2026-12-09",
+      "date_label": "9.12",
+      "cover": "img/covers/2026-12-09_B_homeyard_p3.jpg",
+      "products": [
+        {
+          "id": "1005012986640557",
+          "title": "שקע חכם WiFi",
+          "desc": "Tuya, 16A/20A, מדידת צריכה, טיימר, Alexa/Google",
+          "cat": "home",
+          "price": 18.39,
+          "orig": 39.76,
+          "discount": 54,
+          "orders": 23197,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_B_homeyard_p3_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4svWNq9"
+        },
+        {
+          "id": "1005006995282413",
+          "title": "וילון/שרשרת אורות LED ב-USB עם שלט, 8 מצבים",
+          "desc": "3×1/2/3 מ'",
+          "cat": "gadgets",
+          "price": 11.09,
+          "orig": 23.22,
+          "discount": 52,
+          "orders": 8863,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_B_homeyard_p3_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2Q7m005"
+        },
+        {
+          "id": "1005008144807685",
+          "title": "מאריך ברז מסתובב 1080° מנירוסטה עם 2 מצבי זרם",
+          "desc": "נגד התזות",
+          "cat": "home",
+          "price": 15.79,
+          "orig": 33.06,
+          "discount": 52,
+          "orders": 4348,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_B_homeyard_p3_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4TGrMF3"
+        },
+        {
+          "id": "1005010089175329",
+          "title": "משאבת מים חשמלית נטענת USB לבקבוקי מים גדולים",
+          "desc": "מתקן מים בלחיצה",
+          "cat": "gadgets",
+          "price": 32.99,
+          "orig": 65.98,
+          "discount": 50,
+          "orders": 3508,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_B_homeyard_p3_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3FVzP4v"
+        },
+        {
+          "id": "1005006904767204",
+          "title": "מד מרחק לייזר HAUPTSON 70/100 מ'",
+          "desc": "שטח, נפח, פיתגורס, מסך מואר",
+          "cat": "home",
+          "price": 49.39,
+          "orig": 106.8,
+          "discount": 54,
+          "orders": 3693,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_B_homeyard_p3_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3q0AODP"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09_A_mixed_p11",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 11",
+      "date": "2026-12-09",
+      "date_label": "9.12",
+      "cover": "img/covers/2026-12-09_A_mixed_p11.jpg",
+      "products": [
+        {
+          "id": "1005010707018118",
+          "title": "פנס ראש LED נטען USB עם חיישן תנועה",
+          "desc": "210 לומן, 4 מצבים, עמיד למים",
+          "cat": "gadgets",
+          "price": 11.29,
+          "orig": 24.03,
+          "discount": 53,
+          "orders": 9071,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_A_mixed_p11_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3NMqawp"
+        },
+        {
+          "id": "1005010653468340",
+          "title": "זוג ווקי טוקי וידאו לילדים",
+          "desc": "מסך 2 אינץ', מצלמה, נטען",
+          "cat": "kids",
+          "price": 49.59,
+          "orig": 107.23,
+          "discount": 54,
+          "orders": 2804,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_A_mixed_p11_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3QkWzrR"
+        },
+        {
+          "id": "1005007540144306",
+          "title": "קוביות/אריחי בנייה מגנטיים לילדים",
+          "desc": "STEM, כמה גדלי סטים",
+          "cat": "kids",
+          "price": 14.39,
+          "orig": 28.78,
+          "discount": 50,
+          "orders": 13333,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_A_mixed_p11_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3jpHQTL"
+        },
+        {
+          "id": "1005007477022103",
+          "title": "נר/סט נרות LED נטענים USB עם להבה זזה, שלט רחוק וטיימר",
+          "desc": "10–15 ס\"מ",
+          "cat": "gadgets",
+          "price": 20.39,
+          "orig": 42.7,
+          "discount": 52,
+          "orders": 1861,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_A_mixed_p11_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3YreRAH"
+        },
+        {
+          "id": "1005006994628371",
+          "title": "מייבש נעליים חשמלי HOMEFISH עם חימום ואור UV",
+          "desc": "מנטרל ריחות",
+          "cat": "home",
+          "price": 25.19,
+          "orig": 52.76,
+          "discount": 52,
+          "orders": 2625,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-09_A_mixed_p11_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4FBrykV"
+        }
+      ]
+    },
     {
       "id": "2026-12-08_B_mixed_p10",
       "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 10",
