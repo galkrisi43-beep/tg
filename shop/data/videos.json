@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "groups": [
+    {
+      "id": "2026-12-10_A_car_p5",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 5",
+      "date": "2026-12-10",
+      "date_label": "10.12",
+      "cover": "img/covers/2026-12-10_A_car_p5.jpg",
+      "products": [
+        {
+          "id": "1005006664683545",
+          "title": "מגב טלסקופי נשלף למראות הצד ולשמשות",
+          "desc": "ידית נירוסטה, להב גומי",
+          "cat": "home",
+          "price": 9.07,
+          "orig": 32.82,
+          "discount": 72,
+          "orders": 22686,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-10_A_car_p5_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3HAi1VJ"
+        },
+        {
+          "id": "1005008660485017",
+          "title": "משחת חידוש פלסטיק/עור לרכב CJTHK",
+          "desc": "Back to Black, כולל ספוג",
+          "cat": "car",
+          "price": 6.66,
+          "orig": 14.91,
+          "discount": 55,
+          "orders": 36677,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-10_A_car_p5_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4lU4Pnb"
+        },
+        {
+          "id": "1005013369896613",
+          "title": "מחזיק משקפיים מגנטי לסוכך השמש ברכב",
+          "desc": "עור PU, מחזיק גם כרטיסים",
+          "cat": "car",
+          "price": 6.79,
+          "orig": 14.16,
+          "discount": 52,
+          "orders": 26171,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-10_A_car_p5_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4aZT0KN"
+        },
+        {
+          "id": "1005013393424213",
+          "title": "פס מגן גומי U לקצוות דלתות הרכב",
+          "desc": "אוניברסלי, כמה אורכים וצבעים",
+          "cat": "car",
+          "price": 16.39,
+          "orig": 32.78,
+          "discount": 50,
+          "orders": 10975,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-10_A_car_p5_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4sPdObX"
+        },
+        {
+          "id": "1005005667302272",
+          "title": "כרית/כיסוי קטיפה חם למושב הרכב הקדמי",
+          "desc": "נגד החלקה, כיס צד, כמה צבעים",
+          "cat": "car",
+          "price": 19.69,
+          "orig": 43.88,
+          "discount": 55,
+          "orders": 14197,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-10_A_car_p5_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4TtGMIl"
+        }
+      ]
+    },
     {
       "id": "2026-12-09_B_homeyard_p3",
       "headline": "🏡 גאדג'טים מטורפים לבית ולחצר שהזמנתי מאלי אקספרס · חלק 3",
