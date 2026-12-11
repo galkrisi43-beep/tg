@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "groups": [
+    {
+      "id": "2026-12-11_A_mixed_p12",
+      "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 12",
+      "date": "2026-12-11",
+      "date_label": "11.12",
+      "cover": "img/covers/2026-12-11_A_mixed_p12.jpg",
+      "products": [
+        {
+          "id": "1005009557821832",
+          "title": "מיקרוסקופ דיגיטלי כף יד לילדים עם מסך 2 אינץ'",
+          "desc": "עד פי 1000, נטען, צילום וידאו",
+          "cat": "kids",
+          "price": 69.29,
+          "orig": 157.73,
+          "discount": 56,
+          "orders": 4568,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-11_A_mixed_p12_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2Q6u1Nr"
+        },
+        {
+          "id": "1005009460603084",
+          "title": "קופסת מבוך אינטראקטיבית לחתולים עם כדורים ופעמונים",
+          "desc": "לבד, אימון ומשחק",
+          "cat": "pets",
+          "price": 22.96,
+          "orig": 48.94,
+          "discount": 53,
+          "orders": 11670,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-11_A_mixed_p12_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c31LFNvB"
+        },
+        {
+          "id": "1005006995869243",
+          "title": "קוביית תחנת מזג אוויר חכמה GeekMagic Ultra עם WiFi",
+          "desc": "שעון, תחזית, טמפרטורה, לחות",
+          "cat": "home",
+          "price": 27.09,
+          "orig": 55.0,
+          "discount": 51,
+          "orders": 4005,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-11_A_mixed_p12_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3FVZ0px"
+        },
+        {
+          "id": "1005013265794936",
+          "title": "צנצנת זכוכית HTMCK עם ואקום בלחיצה",
+          "desc": "אחסון פולי קפה/מזון, עמידה בלחות",
+          "cat": "home",
+          "price": 38.17,
+          "orig": 82.87,
+          "discount": 54,
+          "orders": 9207,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-11_A_mixed_p12_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3q0KPe1"
+        },
+        {
+          "id": "1005010323807313",
+          "title": "מכונת קריוקי מיני ניידת K12 עם מיקרופון אלחוטי ורמקול בלוטות'",
+          "desc": "תאורת RGB",
+          "cat": "gadgets",
+          "price": 39.19,
+          "orig": 81.66,
+          "discount": 52,
+          "orders": 4029,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-11_A_mixed_p12_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c385wM97"
+        }
+      ]
+    },
     {
       "id": "2026-12-10_A_car_p5",
       "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 5",
