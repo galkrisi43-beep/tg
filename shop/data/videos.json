@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "groups": [
+    {
+      "id": "2026-12-13_A_car_p6",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 6",
+      "date": "2026-12-13",
+      "date_label": "13.12",
+      "cover": "img/covers/2026-12-13_A_car_p6.jpg",
+      "products": [
+        {
+          "id": "1005007011457855",
+          "title": "ג'ל ניקוי קסם לרכב 70 גרם",
+          "desc": "פתחי מזגן, קונסולה, מקלדת",
+          "cat": "car",
+          "price": 4.69,
+          "orig": 9.52,
+          "discount": 51,
+          "orders": 6852,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-13_A_car_p6_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4lEk0sz"
+        },
+        {
+          "id": "1005009649291107",
+          "title": "מטען לרכב Toocki 4 ב-1 105W עם 2 כבלי USB-C נשלפים ומסך דיגיטלי",
+          "desc": "",
+          "cat": "car",
+          "price": 44.59,
+          "orig": 94.31,
+          "discount": 53,
+          "orders": 4605,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-13_A_car_p6_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4anL1Ut"
+        },
+        {
+          "id": "1005007344918552",
+          "title": "זוג מראות שטח מת קמורות 360° למראות הצד",
+          "desc": "מסגרת עגולה, הדבקה",
+          "cat": "home",
+          "price": 6.59,
+          "orig": 13.74,
+          "discount": 52,
+          "orders": 14564,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-13_A_car_p6_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3PPEVCZ"
+        },
+        {
+          "id": "1005011692438721",
+          "title": "מעמד/מחזיק מטרייה לרכב",
+          "desc": "לדלת, גב מושב או תא מטען, עם ניקוז",
+          "cat": "car",
+          "price": 19.49,
+          "orig": 39.78,
+          "discount": 51,
+          "orders": 7800,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-13_A_car_p6_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4scxPlT"
+        },
+        {
+          "id": "1005009116644054",
+          "title": "כרית מגביהה 7.5 ס\"מ למשענת היד ברכב",
+          "desc": "עור, מחזיק כוסות, כיס וטישו",
+          "cat": "car",
+          "price": 34.19,
+          "orig": 71.22,
+          "discount": 52,
+          "orders": 7062,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-13_A_car_p6_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c34UtW4d"
+        }
+      ]
+    },
     {
       "id": "2026-12-12_A_mixed_p12",
       "headline": "🤯 שאני לא מבין איך חייתי בלעדיהם · חלק 12",
