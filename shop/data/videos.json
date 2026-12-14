@@ -7,7 +7,73 @@
       "date": "2026-12-14",
       "date_label": "14.12",
       "cover": "img/covers/2026-12-14_A_mixed_p13.jpg",
-      "products": []
+      "products": [
+        {
+          "id": "1005009102714647",
+          "title": "שמיכת פלנל מותאמת אישית עם תמונה/טקסט לבחירה",
+          "desc": "כמה גדלים",
+          "cat": "home",
+          "price": 34.19,
+          "orig": 69.78,
+          "discount": 51,
+          "orders": 5442,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-14_A_mixed_p13_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4cBefId"
+        },
+        {
+          "id": "1005007987767480",
+          "title": "כדורגל מרחף לבית עם כרית אוויר, אורות לד ומגן ספוג",
+          "desc": "18 ס\"מ",
+          "cat": "home",
+          "price": 12.57,
+          "orig": 27.86,
+          "discount": 55,
+          "orders": 9977,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-14_A_mixed_p13_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4UHr83j"
+        },
+        {
+          "id": "1005007096770983",
+          "title": "כרית מעמד לטאבלט/טלפון/ספר",
+          "desc": "ספוג, 3 זוויות, כיסוי נשלף, כיסי צד",
+          "cat": "gadgets",
+          "price": 25.14,
+          "orig": 55.73,
+          "discount": 55,
+          "orders": 9308,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-14_A_mixed_p13_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4mRHA6Z"
+        },
+        {
+          "id": "1005009582350684",
+          "title": "מנורת לד לתלייה על מסך המחשב",
+          "desc": "USB, גוונים ובהירות, תאורת RGB אחורית",
+          "cat": "gadgets",
+          "price": 22.69,
+          "orig": 50.29,
+          "discount": 55,
+          "orders": 7550,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-14_A_mixed_p13_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3Jk5hbP"
+        },
+        {
+          "id": "1005008248166146",
+          "title": "רדיו חירום AM/FM/WB עם פנס לד, אזעקת SOS, פאנל סולארי, ידית סיבוב וסוללה 2000mAh",
+          "desc": "",
+          "cat": "home",
+          "price": 97.9,
+          "orig": 195.79,
+          "discount": 50,
+          "orders": 19761,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-14_A_mixed_p13_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4twW9Pn"
+        }
+      ]
     },
     {
       "id": "2026-12-13_A_car_p6",
