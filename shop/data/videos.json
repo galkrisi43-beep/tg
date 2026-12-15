@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "groups": [
+    {
+      "id": "2026-12-15_A_car_p7",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 7",
+      "date": "2026-12-15",
+      "date_label": "15.12",
+      "cover": "img/covers/2026-12-15_A_car_p7.jpg",
+      "products": [
+        {
+          "id": "1005012053066013",
+          "title": "מסך קארפליי/אנדרואיד אוטו אלחוטי נייד לדשבורד",
+          "desc": "מסך מגע, מתאים לכל רכב",
+          "cat": "car",
+          "price": 168.69,
+          "orig": 374.75,
+          "discount": 55,
+          "orders": 2489,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-15_A_car_p7_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2vURvEt"
+        },
+        {
+          "id": "1005010109612538",
+          "title": "ערכת תיקון פנצ'ר לצמיגים",
+          "desc": "ידיות T, רצועות גומי, דבק, תיק נשיאה",
+          "cat": "car",
+          "price": 17.49,
+          "orig": 40.04,
+          "discount": 56,
+          "orders": 8989,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-15_A_car_p7_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c43jtHQh"
+        },
+        {
+          "id": "1005006904551476",
+          "title": "מנורת לד מגע אלחוטית לפנים הרכב",
+          "desc": "נטענת USB, הדבקה, כמה צבעים",
+          "cat": "car",
+          "price": 6.69,
+          "orig": 13.38,
+          "discount": 50,
+          "orders": 5044,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-15_A_car_p7_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4OAEGjr"
+        },
+        {
+          "id": "1005007170801723",
+          "title": "כרית תמיכה לגב התחתון מממורי פום לרכב",
+          "desc": "רצועה למושב, כיסוי נשלף",
+          "cat": "car",
+          "price": 25.19,
+          "orig": 54.16,
+          "discount": 53,
+          "orders": 16104,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-15_A_car_p7_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4CuYJkl"
+        },
+        {
+          "id": "1005012010861949",
+          "title": "מד לחץ אוויר דיגיטלי לצמיגים TG105",
+          "desc": "מסך LCD מואר, PSI/BAR/KPA",
+          "cat": "car",
+          "price": 16.19,
+          "orig": 35.64,
+          "discount": 55,
+          "orders": 3164,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-15_A_car_p7_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3ePgJyz"
+        }
+      ]
+    },
     {
       "id": "2026-12-14_A_mixed_p13",
       "headline": "❄️ שאני לא מבין איך חייתי בלעדיהם · חלק 13",
