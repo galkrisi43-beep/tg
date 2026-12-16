@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "groups": [
+    {
+      "id": "2026-12-16_A_mixed_p14",
+      "headline": "❄️ שאני לא מבין איך חייתי בלעדיהם · חלק 14",
+      "date": "2026-12-16",
+      "date_label": "16.12",
+      "cover": "img/covers/2026-12-16_A_mixed_p14.jpg",
+      "products": [
+        {
+          "id": "1005005788179268",
+          "title": "כרית/בובת פרווה כלב ים שמנמן",
+          "desc": "כמה גדלים, רכה במיוחד",
+          "cat": "pets",
+          "price": 12.92,
+          "orig": 29.12,
+          "discount": 56,
+          "orders": 10874,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-16_A_mixed_p14_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4NzKhUN"
+        },
+        {
+          "id": "1005010037017330",
+          "title": "מנורת לילה קפיברה מסיליקון",
+          "desc": "טפיחה להדלקה, נטענת USB, אור חם",
+          "cat": "gadgets",
+          "price": 9.9,
+          "orig": 21.28,
+          "discount": 53,
+          "orders": 12904,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-16_A_mixed_p14_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4CDujx3"
+        },
+        {
+          "id": "1005008932806538",
+          "title": "טבעת שלט בלוטות' לגלילת סרטונים / העברת עמודים / צילום מרחוק",
+          "desc": "טעינת USB-C, כמה צבעים",
+          "cat": "gadgets",
+          "price": 9.39,
+          "orig": 20.86,
+          "discount": 55,
+          "orders": 13928,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-16_A_mixed_p14_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3dfaGAd"
+        },
+        {
+          "id": "1005012986804011",
+          "title": "מברשת רב-פעמית דו-צדדית להסרת מוך, אבק ושערות חיות",
+          "desc": "מנקה את עצמה",
+          "cat": "pets",
+          "price": 11.39,
+          "orig": 24.52,
+          "discount": 54,
+          "orders": 8165,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-16_A_mixed_p14_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c2uGpHvP"
+        },
+        {
+          "id": "1005010439371417",
+          "title": "מנקה חלונות מגנטי דו-צדדי עם מיכל מים",
+          "desc": "כמה דגמים לפי עובי הזכוכית, חבל בטיחות",
+          "cat": "home",
+          "price": 78.69,
+          "orig": 157.3,
+          "discount": 50,
+          "orders": 2875,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-16_A_mixed_p14_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c43cZifJ"
+        }
+      ]
+    },
     {
       "id": "2026-12-15_A_car_p7",
       "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 7",
