@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "groups": [
+    {
+      "id": "2026-12-17_A_car_p8",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 8",
+      "date": "2026-12-17",
+      "date_label": "17.12",
+      "cover": "img/covers/2026-12-17_A_car_p8.jpg",
+      "products": [
+        {
+          "id": "1005013266036979",
+          "title": "תאורת לד 'עיני שד' לחלון הרכב",
+          "desc": "סולארי + USB, נדבק בוואקום",
+          "cat": "car",
+          "price": 11.39,
+          "orig": 22.78,
+          "discount": 50,
+          "orders": 25739,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-17_A_car_p8_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3ayarJj"
+        },
+        {
+          "id": "1005007539983818",
+          "title": "משקפי נהיגה לילה עם עדשות צהובות",
+          "desc": "מתאים גם מעל משקפי ראייה",
+          "cat": "home",
+          "price": 6.9,
+          "orig": 14.15,
+          "discount": 51,
+          "orders": 14183,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-17_A_car_p8_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4WBF3Sh"
+        },
+        {
+          "id": "1005007546742872",
+          "title": "כיסוי קפוצ'ון מיני לידית ההילוכים",
+          "desc": "אוניברסלי, כמה צבעים",
+          "cat": "home",
+          "price": 7.17,
+          "orig": 17.04,
+          "discount": 58,
+          "orders": 6640,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-17_A_car_p8_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3lIhq8t"
+        },
+        {
+          "id": "1005013288812987",
+          "title": "מחזיק כוסות מתקפל לדלת/למושב",
+          "desc": "קליפס, מתקפל לעיגול",
+          "cat": "car",
+          "price": 10.99,
+          "orig": 23.38,
+          "discount": 53,
+          "orders": 3602,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-17_A_car_p8_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3T8345T"
+        },
+        {
+          "id": "1005011938297426",
+          "title": "בודק מצבר ודינמו דיגיטלי 12V",
+          "desc": "צג לד + נוריות מצב",
+          "cat": "home",
+          "price": 16.96,
+          "orig": 38.69,
+          "discount": 56,
+          "orders": 6304,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-17_A_car_p8_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3shS50z"
+        }
+      ]
+    },
     {
       "id": "2026-12-16_A_mixed_p14",
       "headline": "❄️ שאני לא מבין איך חייתי בלעדיהם · חלק 14",
