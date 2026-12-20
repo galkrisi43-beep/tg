@@ -7,7 +7,73 @@
       "date": "2026-12-20",
       "date_label": "20.12",
       "cover": "img/covers/2026-12-20_A_car_p9.jpg",
-      "products": []
+      "products": [
+        {
+          "id": "1005010285553270",
+          "title": "פס תאורת LED אוטומטי לתא המטען",
+          "desc": "",
+          "cat": "gadgets",
+          "price": 17.9,
+          "orig": null,
+          "discount": null,
+          "orders": 13850,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-20_A_car_p9_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3YhCh7R"
+        },
+        {
+          "id": "1005006966447011",
+          "title": "סורק תקלות OBD2 בלוטוס לרכב",
+          "desc": "",
+          "cat": "car",
+          "price": 8.19,
+          "orig": null,
+          "discount": null,
+          "orders": 9739,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-20_A_car_p9_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4qME8y5"
+        },
+        {
+          "id": "1005009045143799",
+          "title": "זוג פסי מילוי למרווח בין המושבים",
+          "desc": "",
+          "cat": "car",
+          "price": 14.39,
+          "orig": null,
+          "discount": null,
+          "orders": 7693,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-20_A_car_p9_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3j7Jg0V"
+        },
+        {
+          "id": "1005010285347956",
+          "title": "מעמד ואקום מגנטי מתקפל 360° לטלפון",
+          "desc": "",
+          "cat": "gadgets",
+          "price": 15.09,
+          "orig": null,
+          "discount": null,
+          "orders": 6669,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-20_A_car_p9_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3QWYf5F"
+        },
+        {
+          "id": "1005010228910249",
+          "title": "פטיש בטיחות חירום 2 ב-1",
+          "desc": "שובר חלון + חותך חגורה",
+          "cat": "home",
+          "price": 10.29,
+          "orig": null,
+          "discount": null,
+          "orders": 3452,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-20_A_car_p9_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4F1tADf"
+        }
+      ]
     },
     {
       "id": "2026-12-18_A_mixed_p15",
