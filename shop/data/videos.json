@@ -7,7 +7,73 @@
       "date": "2026-12-21",
       "date_label": "21.12",
       "cover": "img/covers/2026-12-21_A_mixed_p16.jpg",
-      "products": []
+      "products": [
+        {
+          "id": null,
+          "title": "מכונת אספרסו ניידת אלחוטית נטענת USB",
+          "desc": "3 ב-1 קפסולות וקפה טחון, 20 בר",
+          "cat": "gadgets",
+          "price": 7.29,
+          "orig": 21.19,
+          "discount": 66,
+          "orders": 68730,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-21_A_mixed_p16_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4LdFB3P"
+        },
+        {
+          "id": null,
+          "title": "מכונת אספרסו ניידת אלחוטית נטענת USB",
+          "desc": "3 ב-1 קפסולות וקפה טחון, 20 בר",
+          "cat": "gadgets",
+          "price": 9.39,
+          "orig": 21.85,
+          "discount": 57,
+          "orders": 21857,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-21_A_mixed_p16_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3lfSDp7"
+        },
+        {
+          "id": null,
+          "title": "מכונת אספרסו ניידת אלחוטית נטענת USB",
+          "desc": "3 ב-1 קפסולות וקפה טחון, 20 בר",
+          "cat": "gadgets",
+          "price": 13.99,
+          "orig": 28.01,
+          "discount": 50,
+          "orders": 14372,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-21_A_mixed_p16_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4VzweCd"
+        },
+        {
+          "id": null,
+          "title": "מכונת אספרסו ניידת אלחוטית נטענת USB",
+          "desc": "3 ב-1 קפסולות וקפה טחון, 20 בר",
+          "cat": "gadgets",
+          "price": 101.02,
+          "orig": 223.72,
+          "discount": 55,
+          "orders": 5971,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-21_A_mixed_p16_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3aGhENB"
+        },
+        {
+          "id": null,
+          "title": "מכונת אספרסו ניידת אלחוטית נטענת USB",
+          "desc": "3 ב-1 קפסולות וקפה טחון, 20 בר",
+          "cat": "gadgets",
+          "price": 7.29,
+          "orig": 14.61,
+          "discount": 50,
+          "orders": 27439,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-21_A_mixed_p16_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3s63Cep"
+        }
+      ]
     },
     {
       "id": "2026-12-20_A_car_p9",
