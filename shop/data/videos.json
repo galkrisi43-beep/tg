@@ -1,6 +1,80 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "groups": [
+    {
+      "id": "2026-12-22_A_car_p10",
+      "headline": "🚗 מוצרים לרכב שהזמנתי מאלי אקספרס ועכשיו אני לא נוסע בלעדיהם · חלק 10",
+      "date": "2026-12-22",
+      "date_label": "22.12",
+      "cover": "img/covers/2026-12-22_A_car_p10.jpg",
+      "products": [
+        {
+          "id": "1005008487547964",
+          "title": "מטען מצבר חכם 12V לרכב",
+          "desc": "תיקון פולסים, צג LCD",
+          "cat": "car",
+          "price": 74.35,
+          "orig": 77.45,
+          "discount": 4,
+          "orders": 2513,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-22_A_car_p10_0.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3LIilBX"
+        },
+        {
+          "id": "1005006249342583",
+          "title": "מברשת רכה לניקוי פנים הרכב ופתחי המזגן",
+          "desc": "",
+          "cat": "car",
+          "price": 8.52,
+          "orig": 29.3,
+          "discount": 71,
+          "orders": 8662,
+          "stars": 4.8,
+          "image": "img/videos/2026-12-22_A_car_p10_1.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3IljmtR"
+        },
+        {
+          "id": "1005011743626785",
+          "title": "לוחית מספר טלפון זמנית לחניה",
+          "desc": "נסתרת בלחיצה, זוהרת בחושך",
+          "cat": "gadgets",
+          "price": 18.69,
+          "orig": 37.4,
+          "discount": 50,
+          "orders": 3967,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-22_A_car_p10_2.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c3IArMO1"
+        },
+        {
+          "id": "1005013266208101",
+          "title": "זוג ווים מעור לתליית שקיות ותיקים על משענת הראש",
+          "desc": "",
+          "cat": "home",
+          "price": 6.49,
+          "orig": 13.08,
+          "discount": 50,
+          "orders": 4365,
+          "stars": 4.9,
+          "image": "img/videos/2026-12-22_A_car_p10_3.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4oxKN7R"
+        },
+        {
+          "id": "1005006364983611",
+          "title": "כפפת צמר מיקרופייבר רכה לשטיפה וניקוי הרכב",
+          "desc": "",
+          "cat": "car",
+          "price": 6.74,
+          "orig": 23.8,
+          "discount": 72,
+          "orders": 7717,
+          "stars": 4.7,
+          "image": "img/videos/2026-12-22_A_car_p10_4.jpg",
+          "link": "https://s.click.aliexpress.com/e/_c4osGro1"
+        }
+      ]
+    },
     {
       "id": "2026-12-21_A_mixed_p16",
       "headline": "❄️ שאני לא מבין איך חייתי בלעדיהם · חלק 16",
